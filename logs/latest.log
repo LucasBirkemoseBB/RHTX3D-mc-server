@@ -1,0 +1,264 @@
+[13:00:14] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.10+7; Arch Linux null) on Linux 6.19.6-arch1-1 (amd64)
+[13:00:14] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) for Minecraft 1.21.11
+[13:00:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[13:00:14] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[13:00:18] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[13:00:18] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[13:00:18] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[13:00:18] [ServerMain/INFO]: No existing world data, creating new world
+[13:00:19] [ServerMain/INFO]: Loaded 1470 recipes
+[13:00:19] [ServerMain/INFO]: Loaded 1584 advancements
+[13:00:19] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[13:00:19] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 252.2ms
+[13:00:20] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[13:00:20] [Server thread/INFO]: Loading properties
+[13:00:20] [Server thread/INFO]: This server is running Paper version 1.21.11-127-main@bd74bf6 (2026-03-10T02:55:23Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[13:00:20] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[13:00:20] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:00:20] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:00:20] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[13:00:20] [Server thread/INFO]: Default game type: SURVIVAL
+[13:00:20] [Server thread/INFO]: Generating keypair
+[13:00:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:00:21] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[13:00:21] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[13:00:21] [Server thread/INFO]: Preparing level "world"
+[13:00:21] [Server thread/INFO]: Selecting spawn point for world 'minecraft:overworld'...
+[13:00:23] [Server thread/INFO]: Selecting spawn point for world 'minecraft:the_nether'...
+[13:00:23] [Server thread/INFO]: Selecting spawn point for world 'minecraft:the_end'...
+[13:00:23] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[13:00:23] [Server thread/INFO]: Preparing spawn area: 100%
+[13:00:23] [Server thread/INFO]: Prepared spawn area in 2506 ms
+[13:00:23] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[13:00:23] [Server thread/INFO]: Preparing spawn area: 100%
+[13:00:23] [Server thread/INFO]: Prepared spawn area in 582 ms
+[13:00:23] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[13:00:23] [Server thread/INFO]: Preparing spawn area: 100%
+[13:00:23] [Server thread/INFO]: Prepared spawn area in 148 ms
+[13:00:23] [Server thread/INFO]: Done preparing level "world" (2.781s)
+[13:00:24] [Server thread/INFO]: [spark] Starting background profiler...
+[13:00:24] [Server thread/INFO]: Running delayed init tasks
+[13:00:24] [Server thread/INFO]: Done (10.349s)! For help, type "help"
+[13:00:24] [Server thread/INFO]: *************************************************************************************
+[13:00:24] [Server thread/INFO]: This is the first time you're starting this server.
+[13:00:24] [Server thread/INFO]: It's recommended you read our 'Getting Started' documentation for guidance.
+[13:00:24] [Server thread/INFO]: View this and more helpful information here: https://docs.papermc.io/paper/next-steps
+[13:00:24] [Server thread/INFO]: *************************************************************************************
+[13:02:30] [User Authenticator #0/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[13:02:33] [Server thread/INFO]: Fwayer joined the game
+[13:02:33] [Server thread/INFO]: Fwayer[/10.212.16.250:48886] logged in with entity id 23 at ([world]-32.5, 64.0, 48.5)
+[13:02:44] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[13:02:44] [Server thread/INFO]: Fwayer left the game
+[13:03:11] [User Authenticator #0/INFO]: UUID of player LennoxDKK1 is 4fdbd0b2-17f9-4912-a69d-d25195bb6441
+[13:03:11] [Server thread/INFO]: LennoxDKK1 joined the game
+[13:03:11] [Server thread/INFO]: LennoxDKK1[/10.212.16.231:60622] logged in with entity id 486 at ([world]-30.5, 63.0, 55.5)
+[13:03:20] [Server thread/INFO]: [Not Secure] [Server] Krispas er gay
+[13:03:20] [User Authenticator #0/INFO]: UUID of player Samlikekristaps is dc9615ed-4951-4d30-8761-59bd8cc20a51
+[13:03:21] [Server thread/INFO]: Samlikekristaps joined the game
+[13:03:21] [Server thread/INFO]: Samlikekristaps[/10.212.16.246:50901] logged in with entity id 693 at ([world]-31.5, 64.0, 47.5)
+[13:03:39] [Server thread/INFO]: [Not Secure] [Server] Krispas er gay
+[13:03:47] [Async Chat Thread - #0/INFO]: <Samlikekristaps> Nej
+[13:04:53] [User Authenticator #1/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[13:04:54] [Server thread/INFO]: Fwayer joined the game
+[13:04:54] [Server thread/INFO]: Fwayer[/10.212.16.250:57854] logged in with entity id 1216 at ([world]-31.429547983176857, 64.0, 48.429804509518476)
+[13:05:22] [Server thread/INFO]: Samlikekristaps has made the advancement [Monster Hunter]
+[13:05:27] [Server thread/INFO]: Fwayer has made the advancement [Stone Age]
+[13:05:57] [Server thread/INFO]: Fwayer has made the advancement [Getting an Upgrade]
+[13:07:51] [Server thread/INFO]: LennoxDKK1 has made the advancement [Stone Age]
+[13:08:44] [Server thread/INFO]: Samlikekristaps has made the advancement [Stone Age]
+[13:09:19] [Server thread/INFO]: Samlikekristaps has made the advancement [Getting an Upgrade]
+[13:09:21] [Server thread/INFO]: LennoxDKK1 has made the advancement [Getting an Upgrade]
+[13:10:29] [Server thread/INFO]: LennoxDKK1 has made the advancement [Monster Hunter]
+[13:11:24] [Server thread/INFO]: LennoxDKK1 has made the advancement [Sweet Dreams]
+[13:11:35] [Server thread/INFO]: Samlikekristaps has made the advancement [Sweet Dreams]
+[13:12:09] [Server thread/INFO]: Fwayer has made the advancement [Monster Hunter]
+[13:14:46] [Server thread/INFO]: Fwayer has made the advancement [Acquire Hardware]
+[13:19:49] [Server thread/INFO]: LennoxDKK1 has made the advancement [Acquire Hardware]
+[13:21:15] [Server thread/INFO]: Fwayer has made the advancement [Isn't It Iron Pick]
+[13:23:01] [Server thread/INFO]: Samlikekristaps has made the advancement [A Seedy Place]
+[13:25:17] [Server thread/INFO]: LennoxDKK1 has made the advancement [Not Today, Thank You]
+[13:25:21] [Server thread/INFO]: Fwayer has made the advancement [Not Today, Thank You]
+[13:26:07] [Server thread/INFO]: LennoxDKK1 has made the advancement [Isn't It Iron Pick]
+[13:26:16] [Server thread/INFO]: Fwayer has made the advancement [Diamonds!]
+[13:26:49] [Server thread/INFO]: Samlikekristaps has made the advancement [Acquire Hardware]
+[13:28:29] [Server thread/INFO]: Samlikekristaps has made the advancement [Isn't It Iron Pick]
+[13:30:02] [Server thread/INFO]: LennoxDKK1 has made the advancement [Suit Up]
+[13:31:49] [Server thread/INFO]: Fwayer has made the advancement [Suit Up]
+[13:33:59] [Server thread/INFO]: Villager Villager['Weaponsmith'/2882, uuid='b644b957-1683-48fc-8e77-7eb84c405bce', l='ServerLevel[world]', x=-333.29, y=81.94, z=282.39, cpos=[-21, 17], tl=23986, v=true] died, message: 'Weaponsmith was slain by Zombie'
+[13:35:02] [Server thread/INFO]: LennoxDKK1 has made the advancement [Hot Stuff]
+[13:38:53] [Server thread/INFO]: Fwayer has made the advancement [Ice Bucket Challenge]
+[13:40:15] [Server thread/INFO]: Samlikekristaps has made the advancement [Suit Up]
+[13:40:19] [Server thread/INFO]: Made Fwayer a server operator
+[13:40:27] [Server thread/INFO]: Fwayer issued server command: /worldborder set 30000
+[13:40:27] [Server thread/INFO]: [Fwayer: Set the world border to 30000.0 block(s) wide]
+[13:41:40] [Server thread/INFO]: Fwayer has made the advancement [Enchanter]
+[13:45:19] [Server thread/INFO]: LennoxDKK1 has made the advancement [Best Friends Forever]
+[13:45:52] [Server thread/INFO]: LennoxDKK1 has made the advancement [Ol' Betsy]
+[13:45:52] [Server thread/INFO]: LennoxDKK1 has made the advancement [Take Aim]
+[13:47:59] [Server thread/INFO]: LennoxDKK1 has made the advancement [Diamonds!]
+[13:54:12] [Server thread/INFO]: Fwayer has made the advancement [Sweet Dreams]
+[14:02:53] [Server thread/INFO]: LennoxDKK1 has made the advancement [Ice Bucket Challenge]
+[14:04:39] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[14:04:39] [Server thread/INFO]: Fwayer left the game
+[14:05:41] [User Authenticator #2/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[14:05:42] [Server thread/INFO]: Fwayer joined the game
+[14:05:42] [Server thread/INFO]: Fwayer[/10.212.16.250:40334] logged in with entity id 40493 at ([world]1759.1820427701127, 64.0, -417.48073640264545)
+[14:07:25] [Server thread/INFO]: LennoxDKK1 has made the advancement [Enchanter]
+[14:07:56] [Server thread/INFO]: Samlikekristaps lost connection: Disconnected
+[14:07:56] [Server thread/INFO]: Samlikekristaps left the game
+[14:13:20] [Server thread/INFO]: LennoxDKK1 has made the advancement [Minecraft: Trial(s) Edition]
+[14:13:47] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[14:13:47] [Server thread/INFO]: Fwayer left the game
+[14:14:10] [User Authenticator #3/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[14:14:10] [Server thread/INFO]: Fwayer joined the game
+[14:14:10] [Server thread/INFO]: Fwayer[/10.212.16.250:49856] logged in with entity id 43632 at ([world]1779.699999988079, 57.0, -428.69999998807907)
+[14:14:34] [Server thread/INFO]: Villager Villager['Villager'/43629, uuid='25792723-7666-4bf2-aeda-e2b000ade125', l='ServerLevel[world]', x=1837.70, y=63.16, z=-431.97, cpos=[114, -27], tl=443, v=true] died, message: 'Villager was slain by Zombie'
+[14:15:55] [Server thread/INFO]: LennoxDKK1 has made the advancement [Under Lock and Key]
+[14:16:28] [Server thread/INFO]: Fwayer has made the advancement [A Seedy Place]
+[14:18:45] [Server thread/INFO]: Villager Villager['Nitwit'/43630, uuid='4f55f1c9-f7e1-4e8d-b20c-6bf8621533c8', l='ServerLevel[world]', x=1838.70, y=67.00, z=-433.30, cpos=[114, -28], tl=5475, v=true] died, message: 'Nitwit was slain by Zombie'
+[14:24:16] [Server thread/INFO]: Fwayer issued server command: /difficulty hard
+[14:24:16] [Server thread/INFO]: [Fwayer: The difficulty has been set to Hard]
+[14:24:52] [Server thread/INFO]: LennoxDKK1 was shot by Skeleton
+[14:31:24] [Server thread/INFO]: LennoxDKK1 was shot by Skeleton
+[14:32:24] [Server thread/INFO]: Villager Villager['Nitwit'/43613, uuid='b1b63679-1d80-4d03-a2f5-172ed271bc23', l='ServerLevel[world]', x=1738.26, y=80.25, z=-397.55, cpos=[108, -25], tl=21859, v=true] died, message: 'Nitwit was slain by Zombie'
+[14:32:40] [Server thread/INFO]: LennoxDKK1 was shot by Skeleton
+[14:36:54] [Server thread/INFO]: Fwayer issued server command: /tellraw @a ["Samlikekrispas was buttfucked by Herobrine"]
+[14:39:48] [Server thread/INFO]: Villager Villager['Villager'/43669, uuid='1f22fcb0-9083-4bd2-ad78-74a7e9ba75ca', l='ServerLevel[world]', x=1718.37, y=105.00, z=-383.04, cpos=[107, -24], tl=30721, v=true] died, message: 'Villager hit the ground too hard while trying to escape Zombie'
+[14:48:03] [Server thread/INFO]: LennoxDKK1 lost connection: Disconnected
+[14:48:03] [Server thread/INFO]: LennoxDKK1 left the game
+[15:03:41] [Server thread/INFO]: Fwayer has made the advancement [What a Deal!]
+[15:17:51] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[15:17:51] [Server thread/INFO]: Fwayer left the game
+[17:05:18] [User Authenticator #4/INFO]: UUID of player LennoxDKK1 is 4fdbd0b2-17f9-4912-a69d-d25195bb6441
+[17:05:19] [Server thread/INFO]: LennoxDKK1 joined the game
+[17:05:19] [Server thread/INFO]: LennoxDKK1[/10.212.16.231:49531] logged in with entity id 65135 at ([world]964.0667799580235, 71.0, -1232.8627912983175)
+[17:13:04] [User Authenticator #5/INFO]: UUID of player AmaZ1ng_DK is 98a839a5-90bb-4ba2-b4b5-de8f3df1b6a0
+[17:13:04] [Server thread/INFO]: AmaZ1ng_DK joined the game
+[17:13:04] [Server thread/INFO]: AmaZ1ng_DK[/10.212.16.211:51982] logged in with entity id 66977 at ([world]-29.5, 63.0, 49.5)
+[17:13:09] [Async Chat Thread - #6/INFO]: <LennoxDKK1> smut pomfrit
+[17:15:10] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Stone Age]
+[17:15:36] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Getting an Upgrade]
+[17:16:50] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Monster Hunter]
+[17:25:31] [Server thread/WARN]: [ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Entity uuid already exists: 3d4fd50f-544d-4186-b006-1949af8f6566, mapped to Sheep['Sheep'/71466, uuid='3d4fd50f-544d-4186-b006-1949af8f6566', l='ServerLevel[world]', x=1563.00, y=98.00, z=-1624.00, cpos=[97, -102], tl=0, v=false], can't add Sheep['Sheep'/71468, uuid='3d4fd50f-544d-4186-b006-1949af8f6566', l='ServerLevel[world]', x=1563.00, y=110.00, z=-1608.00, cpos=[97, -101], tl=0, v=false]
+[17:25:31] [Server thread/WARN]: [ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Entity uuid already exists: 25649c67-cdac-492e-9328-340695d70aa6, mapped to Sheep['Sheep'/71467, uuid='25649c67-cdac-492e-9328-340695d70aa6', l='ServerLevel[world]', x=1561.00, y=103.00, z=-1623.00, cpos=[97, -102], tl=0, v=false], can't add Sheep['Sheep'/71469, uuid='25649c67-cdac-492e-9328-340695d70aa6', l='ServerLevel[world]', x=1564.00, y=111.00, z=-1606.00, cpos=[97, -101], tl=0, v=false]
+[17:30:14] [Server thread/INFO]: AmaZ1ng_DK was shot by Skeleton
+[17:36:16] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Acquire Hardware]
+[17:37:09] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Isn't It Iron Pick]
+[17:37:48] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Not Today, Thank You]
+[17:44:53] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Suit Up]
+[17:47:22] [Server thread/INFO]: LennoxDKK1 has made the advancement [Cover Me with Diamonds]
+[17:48:04] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Diamonds!]
+[17:53:45] [Server thread/INFO]: [Not Secure] [Server] Gay
+[17:54:01] [Async Chat Thread - #8/INFO]: <LennoxDKK1> Krispas er gay
+[17:55:49] [User Authenticator #6/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[17:55:49] [Server thread/INFO]: Fwayer joined the game
+[17:55:49] [Server thread/INFO]: Fwayer[/10.212.16.250:46876] logged in with entity id 83283 at ([world]1768.209177170077, 70.0, -403.9409182852916)
+[17:57:20] [Server thread/INFO]: Fwayer issued server command: /scoreboard objectives add Deaths deathCount Deaths
+[17:57:20] [Server thread/INFO]: [Fwayer: Created new objective [Deaths]]
+[17:57:31] [Server thread/INFO]: Fwayer issued server command: /scoreboard players add @a Deaths
+[17:57:36] [Server thread/INFO]: Fwayer issued server command: /scoreboard players add @a Deaths 0
+[17:57:36] [Server thread/INFO]: [Fwayer: Added 0 to [Deaths] for 3 entities]
+[17:57:42] [Server thread/INFO]: Fwayer issued server command: /scoreboard players display name @a
+[17:57:44] [Server thread/INFO]: Fwayer issued server command: /scoreboard players display name @a Deaths
+[17:57:44] [Server thread/INFO]: [Fwayer: Cleared display name for 3 entities in [Deaths]]
+[17:57:54] [Server thread/INFO]: Fwayer issued server command: /scoreboard objectives setdisplay sidebar Deaths
+[17:57:54] [Server thread/INFO]: [Fwayer: Set display slot sidebar to show objective Deaths]
+[17:58:23] [Server thread/INFO]: Fwayer issued server command: /scoreboard players set LennoxDKK1 Deaths 3
+[17:58:23] [Server thread/INFO]: [Fwayer: Set [Deaths] for LennoxDKK1 to 3]
+[17:58:33] [Server thread/INFO]: Fwayer issued server command: /scoreboard players set AmaZ1ng_DK Deaths ½1
+[17:58:34] [Server thread/INFO]: Fwayer issued server command: /scoreboard players set AmaZ1ng_DK Deaths 1
+[17:58:34] [Server thread/INFO]: [Fwayer: Set [Deaths] for AmaZ1ng_DK to 1]
+[18:01:44] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [The Cutest Predator]
+[18:04:04] [Server thread/INFO]: AmaZ1ng_DK lost connection: Disconnected
+[18:04:04] [Server thread/INFO]: AmaZ1ng_DK left the game
+[18:09:36] [Server thread/INFO]: LennoxDKK1 lost connection: Disconnected
+[18:09:36] [Server thread/INFO]: LennoxDKK1 left the game
+[18:13:08] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[18:13:08] [Server thread/INFO]: Fwayer left the game
+[20:19:39] [User Authenticator #7/INFO]: UUID of player AmaZ1ng_DK is 98a839a5-90bb-4ba2-b4b5-de8f3df1b6a0
+[20:19:39] [Server thread/INFO]: AmaZ1ng_DK joined the game
+[20:19:39] [Server thread/INFO]: AmaZ1ng_DK[/10.212.16.211:59914] logged in with entity id 93502 at ([world]-1746.7752363195907, 63.0, 849.5071275067263)
+[20:21:36] [User Authenticator #8/INFO]: UUID of player LennoxDKK1 is 4fdbd0b2-17f9-4912-a69d-d25195bb6441
+[20:21:36] [Server thread/INFO]: LennoxDKK1 joined the game
+[20:21:36] [Server thread/INFO]: LennoxDKK1[/10.212.16.231:51845] logged in with entity id 94696 at ([world]1387.975922531772, 70.5625, -870.9053361099208)
+[20:21:42] [Server thread/INFO]: AmaZ1ng_DK was blown up by Creeper
+[20:22:59] [User Authenticator #9/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[20:22:59] [Server thread/INFO]: Fwayer joined the game
+[20:22:59] [Server thread/INFO]: Fwayer[/10.212.16.250:50882] logged in with entity id 96120 at ([world]1780.3909560714983, 57.0, -422.06883592641765)
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.481579205451453,0.9755759117863079,16.882195335780352
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:30] [Server thread/WARN]: LennoxDKK1 moved too quickly! 11.291499315963392,1.0,16.686151316856808
+[20:24:33] [Server thread/WARN]: LennoxDKK1 moved too quickly! 7.497843532808702,3.1661092609382138,6.363227281433296
+[20:25:04] [Server thread/INFO]: LennoxDKK1 was kicked due to keepalive timeout!
+[20:25:04] [Server thread/INFO]: LennoxDKK1 lost connection: Timed out
+[20:25:04] [Server thread/INFO]: LennoxDKK1 left the game
+[20:25:05] [User Authenticator #10/INFO]: UUID of player LennoxDKK1 is 4fdbd0b2-17f9-4912-a69d-d25195bb6441
+[20:25:05] [Server thread/INFO]: LennoxDKK1 joined the game
+[20:25:05] [Server thread/INFO]: LennoxDKK1[/10.212.16.231:51917] logged in with entity id 97475 at ([world]1368.3694077926814, 69.02152727054764, -568.2534391145009)
+[20:41:05] [Server thread/INFO]: Fwayer issued server command: /tellraw @a ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:33] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:33] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:33] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:34] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:34] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:34] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:35] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:41:35] [Server thread/INFO]: Fwayer issued server command: /tellraw AmaZ1ng_DK ["AmaZ1ng_DK was shot by Skeleton"]
+[20:42:00] [Server thread/INFO]: LennoxDKK1 fell from a high place
+[20:43:03] [Server thread/INFO]: Fwayer has made the advancement [Cover Me with Diamonds]
+[20:46:12] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Cover Me with Diamonds]
+[20:47:27] [Server thread/INFO]: Fwayer has made the advancement [We Need to Go Deeper]
+[20:55:22] [Server thread/INFO]: Fwayer issued server command: /tellraw @a ["LennoxDKK1 was slain by Drowned using Trident"]
+[20:56:20] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Sweet Dreams]
+[20:59:02] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Hot Stuff]
+[21:01:07] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Ice Bucket Challenge]
+[21:01:50] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [We Need to Go Deeper]
+[21:13:21] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[21:13:21] [Server thread/INFO]: Fwayer left the game
+[21:13:24] [User Authenticator #11/INFO]: UUID of player Fwayer is 22c172cf-1d6a-4664-a348-3b6e0c771432
+[21:13:24] [Server thread/INFO]: Fwayer joined the game
+[21:13:24] [Server thread/INFO]: Fwayer[/10.212.16.250:57038] logged in with entity id 139596 at ([world]1721.8647085505577, 67.0, -301.64777763718496)
+[21:17:19] [Server thread/INFO]: AmaZ1ng_DK has made the advancement [Sneak 100]
+[21:36:01] [Server thread/INFO]: AmaZ1ng_DK lost connection: Disconnected
+[21:36:01] [Server thread/INFO]: AmaZ1ng_DK left the game
+[21:37:01] [Server thread/INFO]: LennoxDKK1 lost connection: Disconnected
+[21:37:01] [Server thread/INFO]: LennoxDKK1 left the game
+[21:47:06] [Server thread/INFO]: Fwayer lost connection: Disconnected
+[21:47:06] [Server thread/INFO]: Fwayer left the game
+[21:47:11] [Server thread/INFO]: Stopping the server
+[21:47:11] [Server thread/INFO]: Stopping server
+[21:47:11] [Server thread/INFO]: Saving players
+[21:47:11] [Server thread/INFO]: Saving worlds
+[21:47:11] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Saved 50 block chunks, 308 entity chunks, 0 poi chunks in world 'world' in 0.05s
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[21:47:11] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[21:47:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.00s
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[21:47:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.00s
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[21:47:12] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[21:47:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[21:47:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:47:12] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:47:12] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[21:47:12] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[21:47:12] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[21:47:12] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[21:47:12] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
